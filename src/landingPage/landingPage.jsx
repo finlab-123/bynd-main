@@ -346,7 +346,6 @@ export default function LandingPage() {
       <div style={styles.page}>
       <div className="hero-banner">
 
-  {/* ✅ REAL IMAGE */}
   <img src={coverImg} alt="Loan Banner" className="hero-image" />
 
   {/* Overlay */}
@@ -378,7 +377,7 @@ export default function LandingPage() {
       background: #f5f5f5;
     }
 
-    /* ✅ PERMANENT IMAGE FIX */
+    /*  PERMANENT IMAGE FIX */
     .hero-image {
       position: absolute;
       inset: 0;
@@ -434,14 +433,14 @@ export default function LandingPage() {
       transform: translateY(-2px);
     }
 
-    /* ✅ LARGE DESKTOP */
+    /*  LARGE DESKTOP */
     @media (min-width: 1400px) {
       .hero-banner {
         height: 580px;
       }
     }
 
-    /* ✅ TABLET */
+    /*  TABLET */
     @media (max-width: 768px) {
 
       .hero-banner {
@@ -460,7 +459,7 @@ export default function LandingPage() {
       }
     }
 
-    /* ✅ MOBILE */
+    /*  MOBILE */
     @media (max-width: 480px) {
 
       .hero-banner {
@@ -610,7 +609,7 @@ export default function LandingPage() {
       object-fit: cover;
     }
 
-    /* ✅ MOBILE */
+    /*  MOBILE */
     @media (max-width: 768px) {
       .invest-container {
         flex-direction: column;

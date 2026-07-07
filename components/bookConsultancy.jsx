@@ -68,7 +68,7 @@ export default function BookConsultancy() {
       await schema.validate(form, { abortEarly: false });
 
       const response = await fetch(
-        "http://localhost:5000/wi6.onrender.com/api/book-consultant",
+        "https://bynd-backend-owi6.onrender.com/wi6.onrender.com/api/book-consultant",
         {
           method: "POST",
           headers: {

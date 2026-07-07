@@ -65,7 +65,7 @@ export default function InvestFormMedical({
         setErrors({});
         try {
           const response = await fetch(
-            API_CONFIG.FORMS.SUBMIT_LOAN_FORM('medical-loan'),
+            API_CONFIG.LOANS.MEDICAL_LOAN,
             {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
@@ -80,7 +80,7 @@ export default function InvestFormMedical({
           const data = await response.json();
 
           if (response.ok) {
-            alert("✅ Medical Loan Application Submitted Successfully!");
+            alert(" Medical Loan Application Submitted Successfully!");
             handleClose();
           } else {
             alert(data.message || "Submission failed");

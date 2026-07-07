@@ -286,7 +286,7 @@ export default function InvestFormEducation({
                 fontWeight: 700,
               }}
             >
-              Apply For Education Loan
+              Apply For supply chain finance
             </h2>
 
             <form onSubmit={handleSubmit}>

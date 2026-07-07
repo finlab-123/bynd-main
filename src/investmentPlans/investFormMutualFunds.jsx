@@ -128,7 +128,7 @@ export default function InvestForm({
           method: "POST",
           body: JSON.stringify({
             ...formData,
-            productCategory: "mutual-fund", // ✅ FIXED: Exact match for Schema/Auto-assigner
+            productCategory: "mutual-fund", //  FIXED: Exact match for Schema/Auto-assigner
           }),
         };
 
@@ -344,7 +344,7 @@ export default function InvestForm({
                   <Field
                     name="aadhar"
                     placeholder="Aadhar Number"
-                    value={formData.aadhar} // ✅ FIXED: Bound missing attributes
+                    value={formData.aadhar} //  FIXED: Bound missing attributes
                     onChange={handleChange}
                     onBlur={handleBlur}
                   />

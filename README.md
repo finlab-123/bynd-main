@@ -72,7 +72,7 @@ npm run preview
 
 ---
 
-### ✅ Linting
+###  Linting
 Run ESLint to check code quality:
 ```bash
 npm run lint

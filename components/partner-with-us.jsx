@@ -30,7 +30,7 @@ const postJsonWithFallback = async (path, payload) => {
   const configuredBase = API_BASE_URL.trim()
   const candidateUrls = configuredBase
     ? [`${configuredBase}${path}`]
-    : [path, `http://localhost:5000${path}`] // Fixed: Closed the backtick here
+    : [path, `https://bynd-backend-owi6.onrender.com${path}`] // Fixed: Closed the backtick here
 
   let lastError = null
 

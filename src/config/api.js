@@ -1,8 +1,4 @@
-const API_BASE_URL =
-  import.meta.env.VITE_API_BASE_URL ||
-  import.meta.env.VITE_API_URL ||
-  'http://localhost:5000';
-
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL;
 export const API_URL = API_BASE_URL;
 
 export const API_CONFIG = {
@@ -29,11 +25,9 @@ export const API_CONFIG = {
   },
 
   FORMS: {
-    // Standard Communication Forms
     GET_IN_TOUCH: `${API_BASE_URL}/api/get-in-touch`,
     BOOK_CONSULTANT: `${API_BASE_URL}/api/book-consultant`,
 
-    // Dynamic routing matchers for standard lead capture handling: router.post('/loans/:category')
     SUBMIT_LOAN_FORM: (category) => {
       const mapping = {
         'home-loan': 'home-loan',
@@ -48,7 +42,6 @@ export const API_CONFIG = {
       return `${API_BASE_URL}/api/loans/${mapped}`;
     },
 
-    // Dynamic routing matchers for standard lead capture handling: router.post('/products/:category')
     SUBMIT_PRODUCT_FORM: (category) => {
       const mapping = {
         'credit-card': 'credit-card',
@@ -66,10 +59,6 @@ export const API_CONFIG = {
   },
 };
 
-/**
- * Generic API Fetch Helper
- * Optimized to normalize responses and prevent runtime reference crashes on the frontend
- */
 export const apiCall = async (url, options = {}) => {
   try {
     const response = await fetch(url, {
@@ -87,11 +76,10 @@ export const apiCall = async (url, options = {}) => {
       };
     }
 
-    // Returns structural safety directly matching your backend controller factory models
     return {
       success: true,
       error: null,
-      data: data // Contains { success: true, message: "...", data: newItem } from your controllers
+      data: data 
     };
 
   } catch (error) {

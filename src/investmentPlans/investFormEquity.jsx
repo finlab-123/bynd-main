@@ -84,7 +84,7 @@ export default function InvestFormEquity({
           const data = await response.json();
 
           if (response.ok) {
-            alert("✅ Equity Investment Application Submitted Successfully!");
+            alert(" Equity Investment Application Submitted Successfully!");
             handleClose();
           } else {
             alert(data.message || "Submission failed");
