@@ -10,6 +10,7 @@ const fieldStyle = {
   lineHeight: "20px",
   boxSizing: "border-box",
   borderRadius: "6px",
+  
   border: "1px solid #cbd5e1",
   fontSize: "12.5px",
   background: "white",
